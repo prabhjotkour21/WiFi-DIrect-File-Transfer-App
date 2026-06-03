@@ -8,6 +8,9 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
+
+
+
 import com.app.wi_fi_direct.R;
 import com.app.wi_fi_direct.Variables;
 import com.app.wi_fi_direct.models.FileModel;
