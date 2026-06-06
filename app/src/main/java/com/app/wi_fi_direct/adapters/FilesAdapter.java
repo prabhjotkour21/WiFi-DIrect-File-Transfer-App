@@ -10,10 +10,10 @@ import android.view.ViewGroup;
 
 
 
-
+  
 import com.app.wi_fi_direct.R;
 import com.app.wi_fi_direct.Variables;
-import com.app.wi_fi_direct.models.FileModel;
+import com.app.wi_fi_direct.models.FileModel; 
 
 import java.io.File;
 import java.util.ArrayList;
